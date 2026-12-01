@@ -5,8 +5,8 @@
   "workers_dev": false,
   "routes": [
     {
-      "pattern": "bg.zel.kim/*",
-      "zone_name": "zel.kim"
+      "pattern": "bettygo.bettergov.ph/*",
+      "zone_name": "bettergov.ph"
     }
   ],
   "observability": {
@@ -17,7 +17,7 @@
   "vars": {
     "DISCORD_CLIENT_ID": "1505119307041079346",
     "DISCORD_GUILD_ID": "1415670958710325270",
-    "DISCORD_REDIRECT_URI": "https://bg.zel.kim/auth/callback",
+    "DISCORD_REDIRECT_URI": "https://bettygo.bettergov.ph/auth/callback",
     "WEBAPP_REDIRECT_URI": "https://volunteers.bettergov.ph/discord-callback,https://better-gov-ph-access-card.vercel.app/discord-callback,http://localhost:3000/discord-callback",
     "ALLOWED_ORIGIN": "https://volunteers.bettergov.ph,https://better-gov-ph-access-card.vercel.app,http://localhost:3000"
   }
